@@ -27,3 +27,16 @@ Intellectual Property
 Copyright © 2026 Christopher Wind. All rights reserved.
 
 Wynd Technologies is proprietary. This public repository does not grant an open-source license to the underlying technology.
+
+
+Official Website
+
+https://wynd-technologies.starryden256.chatgpt.site
+
+Technical Co-Founder Opportunity
+
+Wynd Technologies is seeking a dedicated U.S.-based technical co-founder to advance AetherHI, WyndSpace, Wynd and WyCom.
+
+This is a pre-revenue founding opportunity. Ownership and future compensation will be negotiated privately.
+
+"Express your interest here" (https://github.com/ChristopherNWind/Wynd-Technologies-/issues/1)
