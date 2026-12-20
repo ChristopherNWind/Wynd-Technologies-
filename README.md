@@ -40,3 +40,9 @@ Wynd Technologies is seeking a dedicated U.S.-based technical co-founder to adva
 This is a pre-revenue founding opportunity. Ownership and future compensation will be negotiated privately.
 
 "Express your interest here" (https://github.com/ChristopherNWind/Wynd-Technologies-/issues/1)
+
+## Technology Demonstrations
+
+Explore AetherHI's historical prototype results, mathematical reconstruction tests, model admission, and hardware performance.
+
+[View the AetherHI Demonstration Gallery](DEMONSTRATIONS.md)
